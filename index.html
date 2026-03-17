@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Company Manager</title>
+
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="index.css">
+
+</head>
+
+<body>
+
+<h2>Company Records Manager</h2>
+
+<div class="top-right">
+<input type="text" id="search" placeholder="Search company or id">
+<button onclick="searchRows()">Search</button>
+</div>
+
+<table id="table">
+
+<thead>
+<tr>
+<th>S.No</th>
+<th>Name</th>
+<th>ID</th>
+<th>Password</th>
+<th>Delete</th>
+</tr>
+</thead>
+
+<tbody></tbody>
+
+</table>
+
+<div class="bottom">
+<button onclick="addRow()">Add Row</button>
+<button onclick="saveData()">Save Changes</button>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html> 
